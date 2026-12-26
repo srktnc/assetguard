@@ -1,0 +1,13 @@
+[package]
+name = "srktnc-assetguard"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Scan Git paths, local asset references and Unity metadata"
+repository = "https://github.com/srktnc/assetguard"
+categories = ["command-line-utilities", "game-development"]
+[lib]
+name = "assetguard"
+[[bin]]
+name = "assetguard"
+path = "src/main.rs"
