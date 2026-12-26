@@ -6,6 +6,22 @@
 
 Check tracked asset paths and Unity metadata before a cross-platform build.
 
+## Package installation
+
+Install [srktnc-assetguard](https://crates.io/crates/srktnc-assetguard) with stable Rust.
+
+```sh
+cargo install --locked srktnc-assetguard --version 0.1.0
+```
+
+With [Homebrew](https://github.com/srktnc/homebrew-packages#homebrew), review the [formula](https://github.com/srktnc/homebrew-packages/blob/main/Formula/assetguard.rb) before trusting it.
+
+```sh
+brew tap srktnc/packages
+brew trust --formula srktnc/packages/assetguard
+brew install srktnc/packages/assetguard
+```
+
 ## Run it
 
 Install Git and a current stable Rust toolchain. From any Git checkout, run
